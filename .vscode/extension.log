@@ -1,0 +1,1102 @@
+
+======================================================================
+[2026-04-20 13:30:59.558] Arduino Extension 启动 (v0.2.1)
+  平台: win32 x64
+  VS Code: 1.116.0
+  Node: v22.22.1
+======================================================================
+[2026-04-20 13:30:59.559][INFO] 板卡缓存目录: c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli
+[2026-04-20 13:30:59.559][INFO] [BoardListHistory] 已初始化，加载了 0 个板卡记录，0 个端口记录
+[2026-04-20 13:30:59.561][INFO] [BuildOutputWebview] 编译日志缓存路径: c:\Users\arun9\Downloads\arun~1\Front end back end\.vscode\build-output.log
+[2026-04-20 13:30:59.561][INFO] 刷新板卡列表...
+[2026-04-20 13:30:59.561][INFO] 获取板卡列表...
+[2026-04-20 13:30:59.562][INFO] 验证 Arduino CLI 路径: c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe
+[2026-04-20 13:30:59.572][INFO] 刷新板卡管理器...
+[2026-04-20 13:30:59.574][INFO] 获取已安装的平台列表...
+[2026-04-20 13:30:59.574][INFO] 验证 Arduino CLI 路径: c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe
+[2026-04-20 13:30:59.578][INFO] 获取已安装库列表...
+[2026-04-20 13:30:59.578][INFO] 验证 Arduino CLI 路径: c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe
+[2026-04-20 13:30:59.594][INFO] 已注册调试命令
+[2026-04-20 13:30:59.595][INFO] 正在检测 Arduino CLI...
+[2026-04-20 13:30:59.596][INFO] 验证 Arduino CLI 路径: c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe
+[2026-04-20 13:30:59.600][INFO] Arduino CLI 插件激活完成
+[2026-04-20 13:31:00.161][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-04-20 13:31:00.162][INFO] 已创建项目本地 Arduino CLI 配置目录: c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli
+[2026-04-20 13:31:00.162][INFO] 使用全局共享下载目录: C:\Users\arun9\.arduino-cli-shared\downloads
+[2026-04-20 13:31:00.164][INFO] 已创建/更新项目本地 Arduino CLI 配置: c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli\arduino-cli.yaml
+[2026-04-20 13:31:00.165][INFO] 库目录: c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli\user\libraries
+[2026-04-20 13:31:00.165][INFO] 下载目录: C:\Users\arun9\.arduino-cli-shared\downloads
+[2026-04-20 13:31:00.165][INFO] 执行命令: "c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe" --config-dir "c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli" board list --format json
+[2026-04-20 13:31:00.176][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-04-20 13:31:00.177][INFO] 执行命令: "c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe" --config-dir "c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli" lib list --format json
+[2026-04-20 13:31:04.959][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-04-20 13:31:04.959][INFO] 验证 Arduino CLI 路径: c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe
+[2026-04-20 13:31:05.071][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-04-20 13:31:05.071][INFO] 执行命令: "c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe" --config-dir "c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli" core list --format json
+[2026-04-20 13:31:05.409][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-04-20 13:31:05.547][INFO] CLI 路径已更新为: c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe
+[2026-04-20 13:31:05.547][INFO] 使用内置 Arduino CLI: c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe
+[2026-04-20 13:31:05.548][INFO] Arduino CLI 已就绪: c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe
+[2026-04-20 13:31:05.548][INFO] 版本: 1.4.1
+[2026-04-20 13:31:05.548][INFO] 刷新板卡列表...
+[2026-04-20 13:31:05.548][INFO] 获取板卡列表...
+[2026-04-20 13:31:05.548][INFO] 获取板卡列表...
+[2026-04-20 13:31:05.549][INFO] 执行命令: "c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe" --config-dir "c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli" board list --format json
+[2026-04-20 13:31:05.557][INFO] 执行命令: "c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe" --config-dir "c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli" board list --format json
+[2026-04-20 13:31:05.561][INFO] [BoardDiscovery] 启动板卡实时发现...
+[2026-04-20 13:31:05.568][INFO] [BoardDiscovery] 监听进程已启动
+[2026-04-20 13:31:05.568][INFO] 启动时自动更新 Library Index...
+[2026-04-20 13:31:06.400][INFO] 找到 0 个已安装的平台
+[2026-04-20 13:31:07.670][INFO] 找到 1 个端口
+[2026-04-20 13:31:07.670][INFO] 获取所有已安装的板卡...
+[2026-04-20 13:31:07.670][INFO] 执行命令: "c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe" --config-dir "c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli" board listall --format json
+[2026-04-20 13:31:07.680][INFO] 找到 1 个端口
+[2026-04-20 13:31:07.681][INFO] 获取所有已安装的板卡...
+[2026-04-20 13:31:07.681][INFO] 执行命令: "c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe" --config-dir "c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli" board listall --format json
+[2026-04-20 13:31:08.168][INFO] 找到 0 个已安装的板卡
+[2026-04-20 13:31:08.169][INFO] 加载了 0 个平台，1 个端口
+[2026-04-20 13:31:09.204][INFO] 找到 0 个已安装的库
+[2026-04-20 13:31:12.781][INFO] 找到 1 个端口
+[2026-04-20 13:31:12.782][INFO] 获取所有已安装的板卡...
+[2026-04-20 13:31:12.782][INFO] 执行命令: "c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe" --config-dir "c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli" board listall --format json
+[2026-04-20 13:31:13.311][INFO] 找到 0 个已安装的板卡
+[2026-04-20 13:31:13.312][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-04-20 13:31:13.377][INFO] 找到 0 个已安装的板卡
+[2026-04-20 13:31:13.377][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-04-20 13:31:15.123][INFO] [BoardDiscovery] 端口添加: COM1 - Serial Port
+[2026-04-20 13:31:15.123][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-04-20 13:31:15.123][INFO] 刷新板卡列表...
+[2026-04-20 13:31:15.123][INFO] 获取板卡列表...
+[2026-04-20 13:31:15.123][INFO] 获取板卡列表...
+[2026-04-20 13:31:15.124][INFO] 执行命令: "c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe" --config-dir "c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli" board list --format json
+[2026-04-20 13:31:15.127][INFO] 执行命令: "c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe" --config-dir "c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli" board list --format json
+[2026-04-20 13:31:16.666][INFO] 找到 1 个端口
+[2026-04-20 13:31:16.667][INFO] 获取所有已安装的板卡...
+[2026-04-20 13:31:16.667][INFO] 执行命令: "c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe" --config-dir "c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli" board listall --format json
+[2026-04-20 13:31:17.132][INFO] 找到 0 个已安装的板卡
+[2026-04-20 13:31:17.132][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-04-20 13:31:21.699][INFO] 找到 1 个端口
+[2026-04-20 13:31:21.699][INFO] 获取所有已安装的板卡...
+[2026-04-20 13:31:21.700][INFO] 执行命令: "c:\Users\arun9\AppData\Roaming\Code\User\globalStorage\oakiot.vscode-arduino-cli\arduino-cli\arduino-cli.exe" --config-dir "c:\Users\arun9\Downloads\arun~1\Front end back end\.arduino-cli" board listall --format json
+[2026-04-20 13:31:22.207][INFO] 找到 0 个已安装的板卡
+[2026-04-20 13:31:22.207][INFO] 加载了 0 个平台，1 个端口
+[2026-04-20 13:57:11.241][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 14:02:16.119][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 14:07:21.111][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 14:12:26.131][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 14:17:31.778][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 14:22:36.925][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 14:27:41.878][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 14:32:47.112][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 14:37:53.980][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 14:43:00.805][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 14:48:06.885][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 14:53:13.488][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 14:58:19.675][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 15:03:25.082][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 15:08:30.075][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 15:13:34.206][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 15:18:37.530][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 15:23:41.510][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 15:28:45.349][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 15:33:49.218][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 15:38:53.132][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 15:48:58.078][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 15:54:04.521][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 15:59:10.535][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 16:04:16.264][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 16:09:22.316][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 16:14:28.635][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 16:19:35.022][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 16:24:40.772][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 16:29:46.615][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 16:34:52.903][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 16:39:59.320][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 16:45:05.989][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 16:50:12.200][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 16:55:18.527][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 17:00:25.295][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 17:05:30.842][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 17:10:37.628][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 17:15:44.392][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 17:20:50.807][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 17:25:57.050][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 17:31:03.621][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 17:36:10.453][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 17:41:17.433][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 17:46:23.437][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 17:51:30.070][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 17:56:37.124][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 18:01:43.737][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 18:07:07.453][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 18:12:15.142][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 18:17:22.949][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 18:22:30.052][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 18:27:37.016][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 18:32:43.507][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 18:37:50.439][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 18:42:56.536][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 18:48:03.437][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 18:53:10.580][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 18:58:18.275][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 19:03:25.283][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 19:08:31.736][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 19:13:39.187][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 19:18:46.546][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 19:23:53.982][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 19:29:01.315][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 19:34:08.401][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 19:39:15.355][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 19:44:23.338][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 19:49:30.608][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 19:54:38.727][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 19:59:46.231][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 20:04:53.597][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 20:10:01.676][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 20:15:10.462][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 20:20:18.456][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 20:25:26.368][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 20:30:34.322][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 20:35:41.499][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 20:40:48.822][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 20:45:56.621][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 20:51:04.731][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 20:56:13.022][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 21:01:21.308][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 21:06:29.283][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
+[2026-04-20 21:11:37.386][FATAL] [Global] 未处理的 Promise Rejection: terminated
+  Stack: TypeError: terminated
+	at Fetch.onAborted (node:internal/deps/undici/undici:11322:53)
+	at Fetch.emit (node:events:519:28)
+	at Fetch.terminate (node:internal/deps/undici/undici:10480:14)
+	at Object.onError (node:internal/deps/undici/undici:11445:38)
+	at Request.onError (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\request.js:328:27)
+	at Object.errorRequest (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\core\util.js:795:13)
+	at Socket.onHttpSocketClose (c:\Users\arun9\AppData\Local\Programs\Microsoft VS Code\560a9dba96\resources\app\node_modules\undici\lib\dispatcher\client-h1.js:933:10)
+	at Socket.emit (node:events:531:35)
+	at TCP.<anonymous> (node:net:346:12)
+	at TCP.callbackTrampoline (node:internal/async_hooks:130:17)
