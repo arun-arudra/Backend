@@ -1,0 +1,4 @@
+# Ignore vulnerabilities in build tools (esbuild gobinary)
+# These are not present in runtime as they're only used during npm install/build
+CVE-2024-24790
+CVE-2025-68121

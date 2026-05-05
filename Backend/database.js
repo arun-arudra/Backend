@@ -1,12 +1,18 @@
 const { Pool } = require('pg');
 require('dotenv').config();
 
+// Enable SSL only for Azure PostgreSQL (cloud)
+const dbHost = process.env.DB_HOST || 'localhost';
+const useSSL = dbHost.includes('.database.azure.com');
+
 const pool = new Pool({
-  host: process.env.DB_HOST || 'localhost',
+  host: dbHost,
   port: process.env.DB_PORT || 5432,
   user: process.env.DB_USER || 'postgres',
   password: process.env.DB_PASSWORD || 'postgres',
   database: process.env.DB_NAME || 'socialfeed',
+  // Azure PostgreSQL requires SSL, local Docker does not
+  ssl: useSSL ? { rejectUnauthorized: false } : false,
 });
 
 // Initialize database tables

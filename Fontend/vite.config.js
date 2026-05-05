@@ -6,5 +6,15 @@ export default defineConfig({
   server: {
     host: '0.0.0.0',
     port: 3000,
+    allowedHosts: true,
   },
+  test: {
+    globals: true,
+    environment: 'jsdom',
+    setupFiles: ['./src/setupTests.js'],
+    coverage: {
+      reporter: ['text', 'cobertura'],
+      reportsDirectory: './coverage'
+    }
+  }
 })

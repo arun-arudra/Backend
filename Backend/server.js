@@ -1,18 +1,41 @@
 const express = require('express');
 const cors = require('cors');
+const helmet = require('helmet');
+const rateLimit = require('express-rate-limit');
 const jwt = require('jsonwebtoken');
 const bcrypt = require('bcryptjs');
 const { pool, initDatabase } = require('./database');
-const { initRedis, getCache, setCache, deleteCache, clearCachePattern } = require('./cache');
+const { initRedis, getCache, setCache, deleteCache } = require('./cache');
 require('dotenv').config();
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 4000;
 const JWT_SECRET = process.env.JWT_SECRET || 'your-secret-key';
 
-// Middleware
-app.use(cors());
-app.use(express.json());
+// CORS configuration - allow frontend origins
+const corsOptions = {
+  origin: [
+    'http://localhost:3000',
+    'https://myapp-frontend.orangepebble-e1ef94aa.centralus.azurecontainerapps.io',
+    /\.azurecontainerapps\.io$/  // Allow all Azure Container Apps domains
+  ],
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization'],
+  credentials: true
+};
+
+// Security middleware
+app.use(helmet());
+app.use(cors(corsOptions));
+app.use(express.json({ limit: '10kb' })); // Limit body size
+
+// Rate limiting
+const limiter = rateLimit({
+  windowMs: 15 * 60 * 1000, // 15 minutes
+  max: 100, // Limit each IP to 100 requests per windowMs
+  message: { error: 'Too many requests, please try again later.' }
+});
+app.use('/api/', limiter);
 
 // Auth middleware
 function authenticateToken(req, res, next) {
@@ -264,7 +287,9 @@ async function startServer() {
       } catch (err) {
         console.log(`⏳ Waiting for database... (${retries} retries left)`);
         retries--;
-        if (retries === 0) throw err;
+        if (retries === 0) {
+          throw err;
+        }
         await new Promise(resolve => setTimeout(resolve, 3000));
       }
     }

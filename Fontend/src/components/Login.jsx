@@ -56,7 +56,7 @@ function Login({ onLogin, onToggle }) {
         </button>
       </form>
       <div className="toggle-auth">
-        Don't have an account? <button onClick={onToggle}>Sign up</button>
+        Don&apos;t have an account? <button onClick={onToggle}>Sign up</button>
       </div>
     </div>
   )
