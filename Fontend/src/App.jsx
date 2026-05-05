@@ -1,4 +1,5 @@
-import { useState, useEffect } from 'react'
+// Social Feed App - Updated May 2026
+import { useState } from 'react'
 import Login from './components/Login'
 import Signup from './components/Signup'
 import Feed from './components/Feed'
